@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "test": "node --test tests/resumeFlow.test.mjs",
+    "start": "python3 -m http.server 4173"
+  },
+  "devDependencies": {}
+}
